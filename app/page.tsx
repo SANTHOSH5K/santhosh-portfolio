@@ -8,7 +8,7 @@ const profile = {
   role: "AI & Machine Learning Student",
   email: "kuruvasanth555@gmail.com",
   github: "https://github.com/SANTHOSH5K",
-  linkedin: "https://www.linkedin.com/in/kuruvasanth/",
+  linkedin: "https://www.linkedin.com/in/kuruvasanthosh/",
   leetcode: "https://leetcode.com/u/santhosh55k/",
   resume: "/resume.pdf",
 };
