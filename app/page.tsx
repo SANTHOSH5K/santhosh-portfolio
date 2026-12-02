@@ -277,7 +277,21 @@ export default function Home() {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <main>
+    <main
+      onPointerMove={(event) => {
+        if (event.pointerType === "touch") return;
+
+        document.documentElement.style.setProperty(
+          "--cursor-x",
+          `${event.clientX}px`
+        );
+
+        document.documentElement.style.setProperty(
+          "--cursor-y",
+          `${event.clientY}px`
+        );
+      }}
+    >
       <iframe
         ref={musicFrame}
         className="music-frame"
