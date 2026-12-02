@@ -922,3 +922,33 @@ main { overflow: hidden; }
   .hero-name .name-main,
   .hero-name .name-sub { animation: none; opacity: 1; transform: none; filter: none; }
 }
+
+/* =========================================
+   PREMIUM SOFT BLUE CURSOR GLOW
+========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+
+    background: radial-gradient(
+      circle 170px at var(--cursor-x, -300px) var(--cursor-y, -300px),
+      rgba(104, 166, 255, 0.13),
+      rgba(104, 166, 255, 0.045) 45%,
+      transparent 75%
+    );
+
+    transition: opacity 0.25s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    transition: none;
+  }
+}
+
